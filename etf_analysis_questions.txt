@@ -1,0 +1,52 @@
+ETF Holdings Watchlist Analyzer - Analysefragen
+
+Ausgangspunkt:
+Ich habe mehrere ETFs und moechte verstehen, was in diesen ETFs im Inneren passiert.
+Der Fokus liegt nicht nur auf der ETF-Performance, sondern auf den einzelnen Aktien innerhalb der ETFs.
+
+ETFs / Indexbereiche:
+- MSCI World
+- MSCI Emerging Markets
+- STOXX Europe
+
+Zentrale Fragen:
+
+1. Welche Einzelaktien in meinen ETFs sind in den letzten 30 Tagen stark gestiegen?
+
+2. Welche Einzelaktien in meinen ETFs sind in den letzten 90 Tagen stark gestiegen?
+
+3. Welche Einzelaktien in meinen ETFs sind in den letzten 30 Tagen stark gefallen?
+
+4. Welche Einzelaktien in meinen ETFs sind in den letzten 90 Tagen stark gefallen?
+
+5. Welche Aktien sind neu in einem ETF enthalten?
+
+6. Welche Aktien wurden aus einem ETF entfernt?
+
+7. Welche Aktien zeigen ploetzlich eine hohe Volatilitaet?
+
+8. Welche Aktien liegen nahe an ihrem Hoch?
+
+9. Welche Aktien befinden sich in einem starken Drawdown?
+
+10. Welche Aktien tauchen in mehreren meiner ETFs gleichzeitig auf?
+
+11. Welche Firmen sind in meinem Gesamtportfolio staerker vertreten, als es auf den ersten Blick wirkt?
+
+12. Welche Aktien bewegen sich auffaellig, obwohl ich sie gar nicht einzeln auf dem Schirm hatte?
+
+13. Welche Aktien koennten interessant fuer eine Watchlist sein?
+
+14. Welche Aktien sind zwar stark gestiegen oder gefallen, haben aber wegen geringer ETF-Gewichtung kaum Einfluss?
+
+15. Welche Aktien haben wegen hoher ETF-Gewichtung besonders grossen Einfluss auf mein Portfolio?
+
+Spaetere Erweiterungen:
+- Tableau Dashboard fuer Watchlist-Kandidaten und ETF-Holdings
+- regelmaessige Holdings-Snapshots, um neue und entfernte Aktien zu erkennen
+- Kursdaten-Features wie Return, Volatilitaet, Drawdown und Momentum
+- optionale Alerts, wenn Aktien oder Portfolio-Kennzahlen auffaellig werden
+
+Wichtig:
+Das Projekt gibt keine Kaufempfehlungen. Es soll auffaellige Aktien sichtbar machen,
+damit man sie genauer beobachten und analysieren kann.

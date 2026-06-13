@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+.ipynb_checkpoints/
+
+# Never upload project data to GitHub
+data/
+
+# Generated outputs
+reports/
+
+# Local secrets
+.env
+
+# Keep notebooks versioned
+!notebooks/
+!notebooks/*.ipynb
+
+
