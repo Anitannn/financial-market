@@ -1,4 +1,4 @@
-# ETF Holdings Watchlist Analyzer
+# MSCI EM ETF Holdings Analyzer
 
 This project analyzes what happens inside an Emerging Markets ETF. The focus is not only on the overall ETF performance, but on the individual stocks inside the ETF: which holdings are rising strongly, which ones stand out, which ones matter most because of their ETF weight, and which stocks could become useful watchlist candidates.
 
@@ -85,7 +85,7 @@ The Tableau dashboard visualizes the performance and contribution logic of the E
 
 ![MSCI EM ETF Performance and Contribution Insights](tableau/MSCI%20EM%20ETF%20Performance%20and%20Contribution%20Insights.png)
 
-The dashboard time series are based on `data/tableau/tableau_price_series.csv`. The ranking and variant views also use `data/tableau/tableau_ranking_variants.csv` and `data/tableau/tableau_variant_price_series_topn.csv`.
+The dashboard time series are based on `data/tableau/tableau_price_series.csv`.
 
 ## Matplotlib Control Plots
 
